@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+:root {
+  --accent: #22D3EE;
+  --bg: #0a0a0a;
+  --text: #5B21B6;
+  --muted: #5B21B6;
+  --line: rgba(255,255,255,0.08);
+  --radius: 0;
+}
+
+@theme inline {
+  --color-accent: var(--accent);
+  --color-bg: var(--bg);
+  --color-muted: rgba(0,0,0,0.4);
+  --font-display: "Maven Pro", sans-serif;
+  --font-body: "Ysabeau SC", sans-serif;
+}
+
+@layer base {
+  * { -webkit-tap-highlight-color: transparent; }
+  body {
+    background-color: #0a0a0a;
+    color: #5B21B6;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+html { scroll-behavior: smooth; }

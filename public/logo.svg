@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" fill="none">
+  <defs>
+    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B21B6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="mg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ICON: Hexágono gamer -->
+  <g transform="translate(30, 20)">
+    <polygon points="50,5 88,27 88,73 50,95 12,73 12,27" stroke="url(#mg)" stroke-width="2" fill="none" opacity="0.3"/>
+    <polygon points="50,18 75,32 75,60 50,74 25,60 25,32" stroke="url(#mg2)" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <text x="50" y="52" font-family="'Maven Pro',sans-serif" font-size="20" font-weight="900" fill="url(#mg2)" text-anchor="middle" dominant-baseline="middle">M</text>
+  </g>
+
+  <!-- TEXTO: METANOL -->
+  <text x="115" y="68" font-family="'Maven Pro','Segoe UI',sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="4">METANOL</text>
+
+  <!-- TEXTO: STUDIOS -->
+  <text x="115" y="108" font-family="'Maven Pro','Segoe UI',sans-serif" font-size="28" font-weight="300" fill="url(#mg)" letter-spacing="8">STUDIOS</text>
+
+  <!-- Linhas neon -->
+  <line x1="115" y1="116" x2="460" y2="116" stroke="url(#mg)" stroke-width="1" opacity="0.4"/>
+</svg>
